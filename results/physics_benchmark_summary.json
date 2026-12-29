@@ -1,0 +1,78 @@
+{
+  "exact_3x3_validation": {
+    "exact": {
+      "energy": -1.61125,
+      "abs_magnetization": 0.87107,
+      "specific_heat": 0.62874,
+      "susceptibility": 0.20094,
+      "binder_cumulant": 0.62015
+    },
+    "wolff_mc": {
+      "energy": -1.594,
+      "energy_err": 0.01055,
+      "abs_magnetization": 0.86478,
+      "abs_magnetization_err": 0.00418
+    }
+  },
+  "binder_crossing": {
+    "tc_binder_mean": 2.25488,
+    "tc_binder_std": 0.01854,
+    "tc_exact_onsager": 2.269185,
+    "relative_error_pct": 0.63,
+    "pairwise_crossings": [
+      {
+        "pair": "L=8 x L=12",
+        "tc_estimate": 2.26952
+      },
+      {
+        "pair": "L=12 x L=16",
+        "tc_estimate": 2.23404
+      },
+      {
+        "pair": "L=16 x L=24",
+        "tc_estimate": 2.26109
+      }
+    ]
+  },
+  "finite_size_scaling": {
+    "gamma_over_nu_est": 1.8266,
+    "gamma_over_nu_exact": 1.75,
+    "gamma_over_nu_rel_err_pct": 4.37,
+    "beta_over_nu_est": 0.1098,
+    "beta_over_nu_exact": 0.125,
+    "beta_over_nu_rel_err_pct": 12.17,
+    "gamma_fit_intercept": -3.2293,
+    "beta_fit_intercept": -0.0286,
+    "chi_peaks_by_L": {
+      "8": 1.7759,
+      "12": 3.681,
+      "16": 6.2407,
+      "24": 13.2021
+    },
+    "m_at_tc_by_L": {
+      "8": 0.77201,
+      "12": 0.73694,
+      "16": 0.72497,
+      "24": 0.68157
+    }
+  },
+  "critical_slowing_down": {
+    "L": 24,
+    "temperature": 2.269185,
+    "tau_int_metropolis": 33.901,
+    "tau_int_wolff": 1.924,
+    "decorrelation_speedup_factor": 17.62
+  },
+  "ml_phase_discovery": {
+    "L": 16,
+    "n_snapshots_total": 1260,
+    "pca_explained_variance_ratio": [
+      0.4665,
+      0.0196
+    ],
+    "pc1_magnetization_abs_correlation": 1.0,
+    "tc_ml_estimate": 2.3345,
+    "tc_exact_onsager": 2.269185,
+    "tc_ml_rel_err_pct": 2.88
+  }
+}

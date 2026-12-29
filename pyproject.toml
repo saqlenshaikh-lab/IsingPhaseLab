@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ising-phase-lab"
+version = "1.0.0"
+description = "Computational statistical physics study of 2D Ising criticality via Wolff cluster Monte Carlo, finite-size scaling, and unsupervised ML phase discovery."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+    {name = "Saqlen Shaikh"}
+]
+keywords = [
+    "statistical-physics",
+    "ising-model",
+    "monte-carlo",
+    "wolff-algorithm",
+    "finite-size-scaling",
+    "phase-transitions",
+    "computational-physics",
+]
+dependencies = [
+    "numpy>=1.26.0",
+    "scipy>=1.13.0",
+    "pandas>=2.2.0",
+    "scikit-learn>=1.5.0",
+    "matplotlib>=3.9.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.2.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
